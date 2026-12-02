@@ -1,0 +1,42 @@
+body {
+  background-color: #f4f4f4;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 1em;
+}
+
+.color-grid {
+  margin: 0 auto;
+  padding: 2em;
+  text-align: center;
+}
+
+.color-box {
+  display: inline-block;
+  width: 7em;
+  height: 7em;
+  border-radius: 3.5em;
+  margin: 1em;
+}
+
+/* Colors sourced from https://www.livingspaces.com/globalassets/images/blog/2025/02/0218_earth_tones_palettes_graphic_2025.jpg */
+
+.color1 {
+  background-color: #3b4c62;
+}
+
+.color2 {
+  background-color: rgb(147, 155, 121);
+}
+
+.color3 {
+  background-color: hsl(33, 43%, 40%);
+}
+
+.color4 {
+  background-color: #c46440;
+}
+
+.color5 {
+  background-color: #e9d7c7;
+}

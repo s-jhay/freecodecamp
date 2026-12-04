@@ -1,0 +1,189 @@
+<!--
+Example that was provided for lab - tests weren't checking for features they said they were and lead to accidentally submitting incomplete page while testing and losing access to progress afterwards with the in-browser editor.
+
+Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
+
+User Stories:
+
+Your page should have an h1 element with the text Feature Selection.
+Your page should have a div element with the class feature-card-container.
+Your page should have at least two label elements each with the class feature-card inside the div.
+Each of your label elements should have label text and an input element of type checkbox in them.
+Create a selector that targets the checkboxes, and apply the following styling:
+All of your checkbox elements should be set to appearance: none; in your CSS.
+All of your checkbox elements should have a border width, color and style of your choosing.
+When the checkbox is checked, it should display a checkmark ✓ in the center of the checkbox.
+When the checkbox is checked, the background color of the checkbox should change to a color of your choosing.
+When the checkbox is checked, the border color of the checkbox should change to a color of your choosing.
+
+-->
+<!DOCTYPE html>
+  <base href='' />
+  <style class=&quot;fcc-hide-header&quot;>
+    head *, title, meta, link, script {
+      display: none !important;
+    }
+  </style>
+  <script>
+    window.__frameId = 'fcc-project-preview-frame';
+    function __fccAlertParent(variant, externalLink) {
+      window.parent.postMessage({
+        type: 'fcc:preview:alert',
+        variant: variant,
+        externalLink: externalLink
+      }, 'https://www.freecodecamp.org');
+    }
+    window.onerror = function(msg) {
+      const string = msg.toLowerCase();
+      if (string.includes('script error')) {
+        msg = 'Build error, open your browser console to learn more.';
+      }
+      console.log(msg);
+      return true;
+    };
+    document.addEventListener('click', function(e) {
+      let element = e.target;
+      while(element && element.nodeName !== 'A') {
+        element = element.parentElement;
+      }
+      if (element && element.nodeName === 'A' && new URL(element.href).hash === '') {
+        e.preventDefault();
+        __fccAlertParent('external-link', element.href);      }
+      if (element) {
+        const href = element.getAttribute('href');
+        if (!href || href[0] !== '#' && !href.match(/^https?:\/\//)) {
+          e.preventDefault();
+        }
+        else if (href.match(/^#.+/)) {
+          e.preventDefault();
+          const scrollId = href.substring(1);
+          window.location.hash = scrollId;
+        }
+      }
+    }, false);
+    document.addEventListener('submit', function(e) {
+      const action = e.target.getAttribute('action');
+      e.preventDefault();
+      if (action && action.match(/https?:\/\//)) {
+        __fccAlertParent('external-form', action);
+      }
+    }, false);
+  </script>
+<head></head><head>
+    <meta charset=&quot;UTF-8&quot;>
+    <meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;>
+    <title>Feature Selection</title>
+    <link rel=&quot;stylesheet&quot; data-href=&quot;styles.css&quot;>
+  <style class=&quot;fcc-injected-styles&quot;>body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.feature-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 600px;
+  justify-content: center;
+}
+
+.feature-card-container > * {
+  flex: 1 1 180px;
+}
+
+.feature-card {
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  border-color: #f1be32;
+  box-shadow: 0 4px 12px rgba(255, 201, 53, 0.6);
+}
+
+.feature-card input[type='checkbox'] {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: white;
+}
+
+.feature-card input[type='checkbox']:checked {
+  background-color: #f1be32;
+  border-color: #f1be32;
+}
+
+.feature-card input[type='checkbox']:checked::after {
+  content: '✓';
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  line-height: 20px;
+}
+
+.feature-card h4 {
+  margin: 10px 0 5px;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 600px) {
+  body {
+    height: auto;
+  }
+}</style></head>
+  <body>
+    <h1>Feature Selection</h1>
+    <div class=&quot;feature-card-container&quot;>
+      <label class=&quot;feature-card&quot;>
+        <input type=&quot;checkbox&quot;>
+        <h4>Cloud Storage</h4>
+        <p>100 Gigabyte secure storage</p>
+      </label>
+
+      <label class=&quot;feature-card&quot;>
+        <input type=&quot;checkbox&quot;>
+        <h4>Dedicated Support</h4>
+        <p>24/7 customer help</p>
+      </label>
+
+      <label class=&quot;feature-card&quot;>
+        <input type=&quot;checkbox&quot;>
+        <h4>Advanced Analytics</h4>
+        <p>Insights &amp; reports</p>
+      </label>
+
+      <label class=&quot;feature-card&quot;>
+        <input type=&quot;checkbox&quot;>
+        <h4>Custom User Themes</h4>
+        <p>Personalized dashboard design</p>
+      </label>
+
+      <label class=&quot;feature-card&quot;>
+        <input type=&quot;checkbox&quot;>
+        <h4>Multi-User Collab</h4>
+        <p>Team access and sharing</p>
+      </label>
+
+      <label class=&quot;feature-card&quot;>
+        <input type=&quot;checkbox&quot;>
+        <h4>API Access</h4>
+        <p>Integrate with your custom built tools</p>
+      </label>
+    </div>
+  
+</body>

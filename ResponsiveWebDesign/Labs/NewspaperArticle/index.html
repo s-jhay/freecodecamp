@@ -1,0 +1,38 @@
+<!-- Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
+Link: https://www.freecodecamp.org/learn/responsive-web-design-v9/lab-newspaper-article/build-a-newspaper-article
+
+User Stories:
+
+You should set the root font-size of your HTML document to 24px.
+You should have an element with a class of newspaper that contains all your other elements.
+Your .newspaper element should have a font-size of 16px and a font of Open Sans with a fallback font of sans-serif.
+Within your .newspaper element, you should have at least seven more elements: one for the newspaper name that has a class of name, one for the date of the article with a class of date, one for the headline with a class of headline, one for the sub-headline with a class of sub-headline, one for the author with a class of author, and two paragraphs each with a class of text. All of these elements should be filled with your article information.
+Your .name element should have a font-size that is twice the root element's font-size and should use the Times New Roman font, with a fallback font of serif.
+Your .name and .author elements should use CSS to make all their characters uppercase.
+Your .headline element should have a font-size that is twice its parent element's font-size and should be bold.
+Your .sub-headline element should have a font-weight of 100, a font-size that is 1.5 times its parent element's font-size, and should be italicized.
+Your .author should use CSS to make it bold.
+Your .text elements should have a text-indent of 20px.
+Your .text elements should have a line-height that is twice their parent element's font-size.
+The first letter of your .text elements should be bold and twice the size of their parent element's font-size. Use the ::first-letter selector for this.
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Newspaper Article</title>
+  </head>
+  <body>
+    <main class="newspaper">
+      <h1 class="name">Breaking News</h1>
+      <p class="date">December 7th, 2026</p>
+      <h2 class="headline">Scientists Make Several Groundbreaking Discoveries</h2>
+      <h3 class="sub-headline">Critics asking: Did you really need a study for that?</h3>
+      <p class="author">By Seymore Butts</p>
+      <p class="text">Earlier today World Science Commission spokesperson Dr. Al Coholic announced that a team of scientists have discovered that water is indeed wet. This groundbreaking discovery comes after a ten year research study costing two billion dollars subsidized by the government.</p>
+      <p class="text">Critics like Dr. Brock Lee have already started calling the study into question asking, "Was this really necessary?". Dr. Coholic responded that "Science waits for no man". Dr. Coholic stated that he wishes next settle the scientific debate whether the sky is blue, after this discovery and last year's dicovery of fire being hot.</p>
+    </main>
+  </body>
+</html>

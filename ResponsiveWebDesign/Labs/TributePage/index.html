@@ -1,0 +1,48 @@
+<!-- 
+Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
+
+User Stories:
+
+Your tribute page should have a main element with a corresponding id of main, which contains all other elements.
+You should see an element with an id of title, which contains a string (i.e. text), that describes the subject of the tribute page (e.g. "Dr. Norman Borlaug").
+You should see either a figure or a div element with an id of img-div.
+Within the #img-div element, you should see an img element with a corresponding id="image".
+Within the #img-div element, you should see an element with a corresponding id="img-caption" that contains textual content describing the image shown in #img-div.
+You should see an element with a corresponding id="tribute-info", which contains textual content describing the subject of the tribute page.
+You should see an a element with a corresponding id="tribute-link", which links to an outside site, that contains additional information about the subject of the tribute page. HINT: You must give your element an attribute of target and set it to _blank in order for your link to open in a new tab.
+Your #image should use max-width and height properties to resize responsively, relative to the width of its parent element, without exceeding its original size.
+Your img element should be centered within its parent element.
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tribute Page</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main id="main">
+      <div id="title-div">
+        <h1 id="title">Harambe</h1>
+        <p>Taken too soon, forever in our hearts</p>
+      </div>
+      <figure id="img-div">
+        <!-- Image source: https://tenor.com/view/alpabiminmanitasinabakincaalpolurgibi-gif-25291383 -->
+        <img id="image" src="https://media1.tenor.com/m/iMggJhybkkMAAAAC/alpabiminmanitasinabakincaalpolurgibi.gif" alt="A photo of Harambe">
+        <figcaption id="img-caption">A photo of Harambe posing in a habitat.</figcaption>
+      </figure>
+      <div id="tribute-div">
+        <h2 id="tribute-title">A Timeline of Harambe's Life:</h2>
+        <ul id="tribute-info">
+          <li><span>May 27, 1999</span> - Harambe is born at the Gladys Porter Zoo in Brownsville, Texas, and named by Dan Van Coppennolle who won the local naming contest at the time sponsored by the zoo, and named him after the song "Harambe" by Rita Marley.</li>
+          <li><span>January 6, 2002</span> - A container of chlorine is left too close to a space heater which fills the gorilla enclosure that Harambe, Harambe's mother Kayla, brother Makoko, and half-sister Uzuri are in; all but Harambe die of chlorine gas poisoning.</li>
+          <li><span>September 18, 2014</span> - Harambe is transferred to the Cinncinnati zoo to learn adult gorilla behavior.</li>
+          <li><span>May 28, 2016</span> - Harambe is mercilessly gunned down in his encloser by zoo officials afte a three year old child falls into his enclosure, just one day after his 17th birthday.</li>
+        </ul>
+        <!-- https://genius.com/Rita-marley-harambe-lyrics -->
+        <p id="tribute-quote">"It came to me one day while I was on my treadmill listening to some music. A song by Rita Marley, “Harambe,” came on. It was a live performance recording from a Bob Marley Tribute concert in Central Park. Halfway through the song, Marley explained what Harambe means. It's a Swahaili name meaning working together, pulling together, helping each other, caring, and sharing." -- Dan Van Coppennolle</p>
+        <p id="tribute-link-text">If you have time, you should read more about this incredible primate on his <a id="tribute-link" target="_blank" href="https://en.wikipedia.org/wiki/Harambe" >Wikipedia entry</a>.</p>
+      </div>
+    </main>
+  </body>
+</html>

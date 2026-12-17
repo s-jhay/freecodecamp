@@ -1,0 +1,87 @@
+body {
+  font-family: sans-serif;
+  color: #2e2e2e;
+}
+
+#main {
+  background-color: whitesmoke;
+  height: 95vh;
+  width: 90vw;
+  margin: auto;
+  padding: 20px 40px;
+  border-radius: 8px;
+}
+
+#title {
+  font-size: 2.5rem;
+  margin-bottom: .2em;
+}
+
+#title-div {
+  text-align: center;
+}
+
+#title-div > p {
+  font-size: 1.25rem;
+  margin: 10px;
+  font-style: italic;
+}
+
+#img-div {
+  background-color: white;
+  margin: 20px auto;
+  padding: 10px 0 20px;
+  max-width: 600px;
+}
+
+#image {
+  display: block;
+  height: auto;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+#img-caption{
+  font-size: 1.1rem;
+  margin-top: 10px;
+  padding-left: 2.8em;
+}
+
+#tribute-div {
+  max-width: 750px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+#tribute-div p {
+  margin: 25px auto;
+  padding-left: 1.25em;
+}
+
+#tribute-title {
+  text-align: center;
+}
+
+#tribute-info {
+  font-size: 1.1rem;
+}
+
+ul li {
+  margin: 15px auto;
+}
+
+ul li > span {
+  font-weight: bold;
+}
+
+#tribute-quote {
+  font-style: italic;
+}
+
+#tribute-link-text {
+  font-weight: bold;
+}
+
+#tribute-link {
+  color: teal;
+}

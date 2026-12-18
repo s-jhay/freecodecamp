@@ -1,0 +1,106 @@
+#house {
+  position: relative;
+  width: 500px;
+  height: 400px;
+  background-color: cornflowerblue;
+  border: 4px solid black;
+  margin: 400px auto 0;
+  background: repeating-linear-gradient(cornflowerblue, cornflowerblue 25px, steelblue 25px, steelblue 28px)
+}
+
+#chimney {
+  position: absolute;
+  top: -80px;
+  left: 362px;
+  width: 60px;
+  height: 80px;
+  border: 4px solid sienna;
+  background-color: peru;
+  z-index: -1;
+}
+
+#roof {
+    border: 2px;
+    width: 100%;
+    height: 110px;
+    background-color: green;
+    background: repeating-linear-gradient( 90deg, gray, gray 25px, dimgray 25px, dimgray 34px);
+    position: absolute;
+    top: 0;
+}
+
+#under-roof{
+  position: absolute;
+  top: 110px;
+  height: 10px;
+  width: 100%;
+  background-color: antiquewhite;
+}
+
+#window-1 {
+  position: absolute;
+  bottom: 90px;
+  left: 50px;
+  height: 110px;
+  width: 100px;
+  background-color: antiquewhite;
+  border: 4px solid black;
+}
+
+#window-1 div, #window-2 div {
+  position: absolute;
+  top: 8px;
+  height: 94px;
+  width: 40px;
+  background-color: silver;
+}
+
+#window-1-pane-1, #window-2-pane-1 {
+  left: 7px;
+}
+
+#window-1-pane-2, #window-2-pane-2 {
+  right: 7px;
+}
+
+#window-2 {
+  position: absolute;
+  bottom: 90px;
+  right: 50px;
+  height: 110px;
+  width: 100px;
+  background-color: antiquewhite;
+  border: 4px solid black;
+}
+
+#door-frame {
+  position: absolute;
+  left: 196px;
+  bottom: 0;
+  height: 200px;
+  width: 100px;
+  background-color: antiquewhite;
+  border: 4px solid black;
+  border-bottom: none;
+}
+
+#door {
+  position: absolute;
+  bottom: 0;
+  left: 5px;
+  height: 190px;
+  width: 82px;
+  background-color: indianred;
+  border: 4px solid brown;
+  border-bottom: none;
+}
+
+#door-knob {
+  position: absolute;
+  right: 3px;
+  bottom: 80px;
+  height: 15px;
+  width: 15px;
+  border-radius: 8px;
+  background-color: brown;
+}

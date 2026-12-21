@@ -1,0 +1,181 @@
+<!--
+Link: https://www.freecodecamp.org/learn/responsive-web-design-v9/lab-availability-table/build-an-availability-table
+
+User Stories:
+
+You should have a table with at least three columns and five rows, headers included.
+The first row should have table header cells containing days of the week.
+The first column should have table header cells with a class of time containing time values as their text.
+All data cells should have the class of available-#, where # is a number from 0 to 5 that specifies the number of available people at that time.
+Your table should have a caption element with the text Weekly Meeting Availability Schedule.
+All table header cells in the first row (the days of the week) should have a scope attribute with the value col.
+All table header cells in the first column (the time cells) should have a scope attribute with the value row.
+All data cells with an availability class should have an aria-label attribute that describes the availability level (e.g., 0 available for the available-0 cells, 1 available for the available-1 cells, etc., and 5+ available for the available-5 cells).
+In your :root selector, you should define six CSS variables named --color#, where # is a number from 0 to 5, and assign them each a color value. Use these variables to set the background color of the corresponding .available-# elements.
+In your :root selector, you should define CSS variables named --solid-border and --dashed-border. Use these variables to style the bottom borders of your data cells, alternating between solid and dashed borders depending on the row. Give the rows either the class of sharp or half to style them.
+You should have a div element with the id of legend. It should contain a span element with the text Availability and a div element with the id of legend-gradient.
+You should give the #legend-gradient element a linear gradient that transitions between all the colors from --color0 to --color5 with hard lines.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Availability Table</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <table class="schedule">
+        <caption class="schedule-title">Weekly Meeting Availability Schedule</caption>
+        <tbody>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">0900</th>
+                <th class="header" scope="col">Monday</th>
+                <th class="header" scope="col">Tuesday</th>
+                <th class="header" scope="col">Wednesday</th>
+                <th class="header" scope="col">Thursday</th>
+                <th class="header" scope="col">Friday</th>
+            </tr>
+            <tr class="half">
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-5" aria-label="5+ available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1000</th>
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-5" aria-label="5+ available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-5" aria-label="5+ available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1100</th>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-5" aria-label="5+ available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1200</th>
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-5" aria-label="5+ available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1300</th>
+                <td class="available-5" aria-label="5+ available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-5" aria-label="5+ available"></td>
+                <td class="available-5" aria-label="5+ available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-5" aria-label="5+ available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1400</th>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1500</th>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1600</th>
+                <td class="available-5" aria-label="5+ available"></td>
+                <td class="available-4" aria-label="4 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-3" aria-label="3 available"></td>
+                <td class="available-2" aria-label="2 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-2" aria-label="2 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row" rowspan="2">1700</th>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+            </tr>
+            <tr class="half">
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-0" aria-label="0 available"></td>
+                <td class="available-1" aria-label="1 available"></td>
+            </tr>
+        </tbody>
+    </table>
+    <div id="legend">
+        <span>Availability</span>
+        <div id="legend-gradient-container">
+            <span>0</span>
+            <div id="legend-gradient"></div>
+            <span>5+</span>
+        </div>
+        
+    </div>
+</body>
+
+</html>
